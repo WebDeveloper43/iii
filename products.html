@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catalog — Flagship Smartphones & Curated Accessories | AURA LUXE</title>
+  <meta name="description" content="Browse our complete collection of unlocked luxury smartphones, titanium flagships, planar earbuds, smart watches, and GaN charging stations.">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💎</text></svg>">
+
+  <!-- Core & Page Styles -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/products.css">
+</head>
+<body>
+
+  <!-- Top Ambient Navigation Bar -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <!-- Logo -->
+      <a href="index.html" class="brand-logo" aria-label="AURA LUXE Home">
+        <div class="logo-symbol">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+            <polyline points="2 17 12 22 22 17"/>
+            <polyline points="2 12 12 17 22 12"/>
+          </svg>
+        </div>
+        <div class="logo-text">AURA<span>LUXE</span></div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="desktop-nav" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="products.html?category=phones" class="nav-link active">Flagships</a>
+        <a href="products.html?category=accessories" class="nav-link">Accessories</a>
+        <a href="compare.html" class="nav-link">Compare</a>
+        <a href="about.html" class="nav-link">Heritage</a>
+        <a href="contact.html" class="nav-link">Concierge</a>
+      </nav>
+
+      <!-- Header Action Buttons -->
+      <div class="header-actions">
+        <button class="action-btn open-cart-trigger" title="Luxury Bag" aria-label="Bag">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span class="badge-count cart-count-badge" style="display:none;">0</span>
+        </button>
+
+        <!-- Mobile Toggle -->
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-backdrop" id="mobileBackdrop"></div>
+  <aside class="mobile-menu-drawer" id="mobileMenuDrawer" aria-label="Mobile Navigation Drawer">
+    <div class="mobile-nav-links">
+      <a href="index.html" class="mobile-nav-link">
+        <span>Home</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+      </a>
+      <a href="products.html?category=phones" class="mobile-nav-link active">
+        <span>Flagship Smartphones</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+      </a>
+      <a href="products.html?category=accessories" class="mobile-nav-link">
+        <span>Curated Accessories</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+      </a>
+      <a href="compare.html" class="mobile-nav-link">
+        <span>Side-by-Side Matrix</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+      </a>
+      <a href="about.html" class="mobile-nav-link">
+        <span>Heritage & Science</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+      </a>
+      <a href="contact.html" class="mobile-nav-link">
+        <span>VIP Concierge</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+      </a>
+    </div>
+
+    <div class="mobile-drawer-footer">
+      <button class="btn btn-primary open-cart-trigger" style="width:100%;">
+        Open Luxury Bag (<span class="cart-count-badge">0</span>)
+      </button>
+    </div>
+  </aside>
+
+  <!-- Mobile Bottom Tab Bar -->
+  <div class="mobile-bottom-bar">
+    <a href="index.html" class="bottom-tab">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <span>Home</span>
+    </a>
+    <a href="products.html" class="bottom-tab active">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>
+      <span>Shop</span>
+    </a>
+    <a href="compare.html" class="bottom-tab">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>
+      <span>Compare</span>
+    </a>
+    <button class="bottom-tab open-cart-trigger" style="background:none;border:none;">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+      <span>Bag</span>
+      <span class="badge-count cart-count-badge" style="display:none;">0</span>
+    </button>
+  </div>
+
+  <main>
+    <!-- Catalog Header -->
+    <section class="catalog-header-section">
+      <div class="container">
+        <div class="catalog-breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Exclusive Catalog</span>
+        </div>
+
+        <div class="catalog-title-row">
+          <div>
+            <div class="section-label">Haute Silicon & Accessories</div>
+            <h1>The Complete Collection</h1>
+          </div>
+          <div class="catalog-stats" id="productsCountDisplay">
+            Showing luxury creations
+          </div>
+        </div>
+
+        <!-- Primary Category Filter Tabs -->
+        <div class="category-tabs-wrapper">
+          <div class="category-tabs">
+            <button class="category-tab-btn active" data-category="all">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>
+              All Creations
+            </button>
+            <button class="category-tab-btn" data-category="phones">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+              Flagship Phones
+            </button>
+            <button class="category-tab-btn" data-category="earbuds">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></svg>
+              Planar Earbuds
+            </button>
+            <button class="category-tab-btn" data-category="watches">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="7"/><polyline points="12 9 12 12 13.5 13.5"/><path d="M16.51 17.35l-.35 3.83a2 2 0 0 1-2 1.82H9.83a2 2 0 0 1-2-1.82l-.35-3.83m.01-10.7l.35-3.83A2 2 0 0 1 9.83 1h4.34a2 2 0 0 1 2 1.82l.35 3.83"/></svg>
+              Smart Watches
+            </button>
+            <button class="category-tab-btn" data-category="chargers">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              GaN Fast Chargers
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catalog Control Bar & Products Main Section -->
+    <section style="padding: 30px 0 80px;">
+      <div class="container">
+        
+        <!-- Control Bar (Live Search, Sort, View Toggle) -->
+        <div class="catalog-control-bar">
+          <div class="catalog-search-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"/>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+            <input type="text" class="catalog-search-input" id="catalogSearchInput" placeholder="Search by model, brand, titanium, silicon..." aria-label="Search catalog">
+          </div>
+
+          <div class="catalog-filters-group">
+            <div class="custom-select-wrap">
+              <select class="catalog-select" id="catalogSortSelect" aria-label="Sort products">
+                <option value="featured">Featured Curations</option>
+                <option value="price-low">Price: Low to High</option>
+                <option value="price-high">Price: High to Low</option>
+                <option value="rating">Highest VIP Rating</option>
+                <option value="reviews">Most Reviewed</option>
+              </select>
+              <svg class="select-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </div>
+
+            <div class="view-mode-toggle">
+              <button class="view-btn active" id="gridViewBtn" title="Grid View" aria-label="Grid View">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>
+              </button>
+              <button class="view-btn" id="listViewBtn" title="List View" aria-label="List View">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Secondary Brand / Subcategory Filter Chips -->
+        <div class="filter-chips-row">
+          <span style="font-size:0.8rem;color:var(--text-muted);margin-right:4px;">Filter Brand:</span>
+          <div id="brandChipsContainer" style="display:inline-flex;gap:8px;flex-wrap:wrap;">
+            <!-- Rendered dynamically -->
+          </div>
+          <button class="clear-filters-btn" onclick="clearAllFilters()">Reset Filters</button>
+        </div>
+
+        <!-- Product Grid Output -->
+        <div class="products-main-grid" id="productsMainGrid">
+          <!-- Rendered dynamically via js/products.js -->
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Sticky Floating Compare Bar -->
+  <div class="floating-compare-bar" id="floatingCompareBar">
+    <div style="display:flex;align-items:center;gap:16px;">
+      <div style="font-size:0.85rem;font-weight:700;color:var(--accent-cyan);display:flex;align-items:center;gap:6px;">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>
+        Compare Matrix (<span id="compareSelectedCount">0/4</span>)
+      </div>
+      <div class="compare-preview-items" id="comparePreviewItems">
+        <!-- Rendered dynamically -->
+      </div>
+    </div>
+
+    <div class="compare-bar-actions">
+      <button class="btn btn-secondary" onclick="clearCompareList()" style="font-size:0.75rem;padding:6px 12px;">Clear</button>
+      <a href="compare.html" class="btn btn-primary" style="font-size:0.8rem;padding:8px 18px;">
+        View Showdown
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <!-- Global Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <div class="footer-brand-col">
+          <a href="index.html" class="brand-logo" style="margin-bottom:12px;">
+            <div class="logo-symbol">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+                <polyline points="2 17 12 22 22 17"/>
+              </svg>
+            </div>
+            <div class="logo-text">AURA<span>LUXE</span></div>
+          </a>
+          <p>The definitive luxury destination for unlocked flagship smartphones, bespoke metallurgy, and audiophile acoustic accessories.</p>
+        </div>
+
+        <div>
+          <div class="footer-heading">Flagship Catalog</div>
+          <div class="footer-links">
+            <a href="products.html?brand=iPhone">Apple iPhone 16 Pro</a>
+            <a href="products.html?brand=Samsung">Samsung Galaxy S25</a>
+            <a href="products.html?brand=Google Pixel">Google Pixel 9 Pro</a>
+            <a href="products.html?brand=OnePlus">OnePlus 13 Series</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-heading">Navigation</div>
+          <div class="footer-links">
+            <a href="compare.html">Side-by-Side Matrix</a>
+            <a href="about.html">Materials & Craft</a>
+            <a href="contact.html">VIP Concierge</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-heading">VIP Concierge Club</div>
+          <p style="color:var(--text-secondary);font-size:0.85rem;margin-bottom:10px;">Receive private allocation notices & early drop access.</p>
+          <form class="footer-newsletter-form">
+            <input type="email" placeholder="Enter your email" required aria-label="Email">
+            <button type="submit" class="btn btn-primary" style="padding:10px 18px;">Join</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 AURA LUXE Technologies Inc. All rights reserved.</div>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Charter</a>
+          <a href="#">VIP Terms</a>
+          <a href="contact.html">Global Boutiques</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-Over Cart Drawer -->
+  <div class="cart-drawer-overlay" id="cartDrawerOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping Bag">
+    <div class="cart-header">
+      <h3>
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        Your Luxury Bag
+      </h3>
+      <button class="close-drawer-btn" id="closeCartDrawerBtn" aria-label="Close Bag">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+
+    <div class="cart-items-container" id="cartItemsContainer">
+      <!-- Populated dynamically via app.js -->
+    </div>
+
+    <div class="cart-footer">
+      <div class="cart-row">
+        <span>Subtotal</span>
+        <span id="cartSubtotal">$0.00</span>
+      </div>
+      <div class="cart-row">
+        <span>Estimated Tax (8%)</span>
+        <span id="cartTax">$0.00</span>
+      </div>
+      <div class="cart-row">
+        <span>Express Courier</span>
+        <span id="cartShipping" style="color:var(--accent-emerald);">FREE (VIP)</span>
+      </div>
+      <div class="cart-row total-row">
+        <span>Estimated Total</span>
+        <span id="cartTotal" class="gradient-text">$0.00</span>
+      </div>
+      <button class="btn btn-primary checkout-btn" onclick="processCheckout()">
+        Proceed to VIP Checkout
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </button>
+    </div>
+  </aside>
+
+  <!-- Quick View Modal -->
+  <div class="modal-overlay" id="quickViewModal">
+    <div class="modal-card">
+      <button class="modal-close" onclick="closeQuickView()" aria-label="Close Modal">✕</button>
+      <div id="quickViewContent">
+        <!-- Rendered dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Checkout Simulation Modal -->
+  <div class="modal-overlay" id="checkoutModal">
+    <div class="modal-card" style="max-width:540px;">
+      <button class="modal-close" onclick="closeCheckoutModal()" aria-label="Close Checkout">✕</button>
+      <div style="text-align:center;margin-bottom:24px;">
+        <div class="section-label" style="margin-bottom:8px;">VIP Express Checkout</div>
+        <h2 style="font-size:1.6rem;">Complete Your Acquisition</h2>
+        <p style="color:var(--text-secondary);font-size:0.88rem;">Encrypted 256-bit SSL transaction with discrete luxury shipping.</p>
+      </div>
+
+      <div style="background:rgba(255,255,255,0.03);border:1px solid var(--border-subtle);border-radius:var(--radius-md);padding:16px;margin-bottom:20px;">
+        <div style="display:flex;justify-content:space-between;margin-bottom:8px;font-size:0.9rem;">
+          <span style="color:var(--text-secondary);">Items in Order:</span>
+          <strong id="checkoutItemCount">0 items</strong>
+        </div>
+        <div style="display:flex;justify-content:space-between;font-size:1.1rem;font-weight:700;">
+          <span>Total Amount:</span>
+          <span id="checkoutFinalTotal" style="color:var(--accent-cyan);">$0.00</span>
+        </div>
+      </div>
+
+      <form onsubmit="event.preventDefault(); confirmOrder();" style="display:flex;flex-direction:column;gap:14px;">
+        <div>
+          <label style="font-size:0.8rem;color:var(--text-secondary);display:block;margin-bottom:4px;">Full Legal Name</label>
+          <input type="text" value="Julian Alexander" required style="width:100%;padding:10px 14px;background:rgba(0,0,0,0.4);border:1px solid var(--border-medium);border-radius:var(--radius-sm);color:#fff;">
+        </div>
+        <div>
+          <label style="font-size:0.8rem;color:var(--text-secondary);display:block;margin-bottom:4px;">Insured Delivery Address</label>
+          <input type="text" value="740 Park Avenue, Penthouse B, New York, NY 10021" required style="width:100%;padding:10px 14px;background:rgba(0,0,0,0.4);border:1px solid var(--border-medium);border-radius:var(--radius-sm);color:#fff;">
+        </div>
+        <div>
+          <label style="font-size:0.8rem;color:var(--text-secondary);display:block;margin-bottom:4px;">Payment Method</label>
+          <select class="catalog-select" style="width:100%;padding:10px 14px;">
+            <option> Apple Pay (Instant VIP Token)</option>
+            <option>💳 Visa / Master Black Card (Ending in 8832)</option>
+            <option>⚡ Klarna 0% Interest (4x Installments)</option>
+            <option>₿ Crypto via BitPay (BTC/ETH/USDT)</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn-primary" id="placeOrderBtn" style="margin-top:10px;padding:14px;font-size:1rem;">
+          Complete VIP Order & Pay
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Order Success Modal -->
+  <div class="modal-overlay" id="orderSuccessModal">
+    <div class="modal-card" style="max-width:480px;text-align:center;padding:40px 28px;">
+      <button class="modal-close" onclick="closeOrderSuccessModal()" aria-label="Close">✕</button>
+      <div style="width:72px;height:72px;border-radius:var(--radius-full);background:rgba(16,185,129,0.15);color:var(--accent-emerald);display:flex;align-items:center;justify-content:center;margin:0 auto 20px;">
+        <svg viewBox="0 0 24 24" width="38" height="38" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+      </div>
+      <h2 style="font-size:1.7rem;margin-bottom:8px;">Acquisition Confirmed</h2>
+      <p style="color:var(--text-secondary);font-size:0.9rem;margin-bottom:18px;">
+        Your order <strong id="confirmedOrderNumber" style="color:var(--accent-cyan);">AURA-892102</strong> has been logged. Our concierge team is preparing your custom sealed packaging.
+      </p>
+      <div style="background:rgba(255,255,255,0.03);border:1px solid var(--border-subtle);border-radius:var(--radius-md);padding:14px;margin-bottom:24px;text-align:left;font-size:0.85rem;">
+        <div style="color:var(--accent-cyan);font-weight:600;margin-bottom:4px;">✓ 2-Year VIP Warranty Activated</div>
+        <div style="color:var(--text-muted);">Real-time courier GPS tracking link has been dispatched to your email.</div>
+      </div>
+      <button class="btn btn-primary" onclick="closeOrderSuccessModal()" style="width:100%;">
+        Return to Catalog
+      </button>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+  </button>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/products.js"></script>
+</body>
+</html>
